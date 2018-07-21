@@ -15,7 +15,7 @@ for (let i = 0; i < 21; i++) {
 }
 
 filterPromises(promises)
-.then(x=>console.log(x))  //{ successfulCount: 1,results: [ {resultObject} ],failedCount: 1, errors: [ {error} ] }
+.then(x=>yourFunctionThatWillHandleTheResponse(x))
 .catch(err => console.error(err));  
 ```
 
