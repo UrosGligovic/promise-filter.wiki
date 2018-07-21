@@ -18,3 +18,13 @@ filterPromises(promises)
 .then(x=>console.log(x))  //{ successfulCount: 1,results: [ {resultObject} ],failedCount: 1, errors: [ {error} ] }
 .catch(err => console.error(err));  
 ```
+
+### Return Object Structure
+
+```
+{ successfulCount: $numberOfResolvedPromises,
+  results: $ListOfResolvedValues,
+  failedCount: $numberOfRejectedPromises,
+  errors:  $ListOfRejections }`
+
+```
